@@ -16,3 +16,16 @@ stored images in firebase database
 
 
 ![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/database.JPG)
+
+
+
+started ionic in cmd prompt
+
+![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/cmd.JPG)
+
+
+
+started android project using ionic
+
+
+![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/ionic3.PNG)
