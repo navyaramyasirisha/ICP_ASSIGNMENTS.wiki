@@ -1,0 +1,18 @@
+created login using gmail authentication
+
+
+![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/starting_ionic.PNG)
+
+
+
+captured images using camera
+
+
+![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/phone_output.jpg)
+
+
+
+stored images in firebase database
+
+
+![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/database.JPG)
