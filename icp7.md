@@ -2,7 +2,9 @@
 
 class id: 26
 
-2. ruthvic
+
+
+2.name:ruthvic
 
 class id :30
 
@@ -40,3 +42,11 @@ started android project using ionic
 
 
 ![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/ICP7/Document/ionic3.PNG)
+
+
+
+
+icp partner's wiki link
+
+
+https://github.com/Ruthvicp/ICP_Team_11-2/wiki/ICP-7-(Firebase)
