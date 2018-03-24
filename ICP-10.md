@@ -1,3 +1,9 @@
+# navya ramya sirisha
+
+
+# class id: 26
+
+
 install npm and node
 
 ![](https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/blob/master/icp10/DOCUMENTATION/dependencies.JPG)
